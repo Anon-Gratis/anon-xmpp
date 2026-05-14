@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pref_about_message" translatable="false">
+                //  ANON XMPP
+                \n\nAn encrypted, Tor-anonymized XMPP client for the privacy-minded.
+                Fork of Conversations (Daniel Gultsch) with embedded Tor, OMEMO-only,
+                no Google Play Services, no analytics, anonymous registration against
+                anon.gratis.
+                \n\nWe are Anonymous.  We are Legion.  We do not forgive censorship.
+                We do not forget injustice.  We are everywhere.  We are no one.
+                Expect us.
+                \n\n———
+                \n\nBuild
+                \n  upstream    Conversations @ 666e6c3
+                \n  tor binary  info.guardianproject:tor-android:0.4.8.16
+                \n  socks port  127.0.0.1:9050
+                \n  signing     debug keystore (release pipeline pending)
+                \n\nDefaults locked
+                \n  [+]  use_tor = true (cannot bypass without manual toggle)
+                \n  [+]  omemo_setting = always (plaintext sends refused)
+                \n  [+]  send_crash_reports = false
+                \n  [+]  default_push_server = none (no FCM, no Google)
+                \n\nReceivers wired
+                \n  [+]  info.guardianproject.panic.action.TRIGGER → wipes all data
+                \n\n———
+                \n\nLicense
+                \n\nGPL-3.0-or-later. Source for our fork lives in the
+                anon-gratis project tree; upstream is at
+                https://codeberg.org/iNPUTmice/Conversations
+                \n\nThird-party libraries: Android Jetpack, OpenKeychain Intents,
+                Material Components, Guava, ZXing, OkHttp, Retrofit,
+                Android Image Cropper, WebRTC, Transcoder, ToastCompat,
+                ShortcutBadger, Bouncy Castle, Conscrypt, HSLuv, JXMPP,
+                MiniDNS, osmdroid, libsignal-protocol, tor-android (Guardian
+                Project), libphonenumber-android. Each retains its own license;
+                see the upstream LICENSE file and the individual project pages.
+                \n\nMaps © OpenStreetMap contributors.
+                \n\n———
+                \n\n   _______________
+                \n  /               \\
+                \n |       . .       |
+                \n  \\      \\_/      /
+                \n   \\______|______/
+                \n\nBuilt by ghosts.  Operated by no one.
+                \nYou cannot arrest an idea.
+                \n
+    </string>
+</resources>

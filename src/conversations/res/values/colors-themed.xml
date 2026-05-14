@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Anon palette overrides for the conversations flavor. Both light and dark
+     variants resolve to the same black/white/red terminal aesthetic so the app
+     looks consistent regardless of system theme preference. -->
+<resources>
+    <!-- LIGHT VARIANT (we force-dark this) -->
+    <color name="md_theme_light_primary">#FFFFFF</color>
+    <color name="md_theme_light_onPrimary">#000000</color>
+    <color name="md_theme_light_primaryContainer">#1A1A1A</color>
+    <color name="md_theme_light_onPrimaryContainer">#FFFFFF</color>
+    <color name="md_theme_light_secondary">#888888</color>
+    <color name="md_theme_light_onSecondary">#000000</color>
+    <color name="md_theme_light_secondaryContainer">#141414</color>
+    <color name="md_theme_light_onSecondaryContainer">#CCCCCC</color>
+    <color name="md_theme_light_tertiary">#888888</color>
+    <color name="md_theme_light_onTertiary">#000000</color>
+    <color name="md_theme_light_tertiaryContainer">#1A1A1A</color>
+    <color name="md_theme_light_onTertiaryContainer">#CCCCCC</color>
+    <color name="md_theme_light_error">#FF0000</color>
+    <color name="md_theme_light_errorContainer">#330000</color>
+    <color name="md_theme_light_onError">#FFFFFF</color>
+    <color name="md_theme_light_onErrorContainer">#FFAAAA</color>
+    <color name="md_theme_light_background">#000000</color>
+    <color name="md_theme_light_onBackground">#FFFFFF</color>
+    <color name="md_theme_light_surface">#0A0A0A</color>
+    <color name="md_theme_light_onSurface">#FFFFFF</color>
+    <color name="md_theme_light_surfaceVariant">#1A1A1A</color>
+    <color name="md_theme_light_onSurfaceVariant">#FFFFFF</color>
+    <color name="md_theme_light_outline">#444444</color>
+    <color name="md_theme_light_inverseOnSurface">#000000</color>
+    <color name="md_theme_light_inverseSurface">#CCCCCC</color>
+    <color name="md_theme_light_inversePrimary">#888888</color>
+    <color name="md_theme_light_shadow">#000000</color>
+    <color name="md_theme_light_surfaceTint">#FFFFFF</color>
+    <color name="md_theme_light_outlineVariant">#333333</color>
+    <color name="md_theme_light_scrim">#000000</color>
+
+    <!-- DARK VARIANT (identical to light — Anon stays Anon either way) -->
+    <color name="md_theme_dark_primary">#FFFFFF</color>
+    <color name="md_theme_dark_onPrimary">#000000</color>
+    <color name="md_theme_dark_primaryContainer">#1A1A1A</color>
+    <color name="md_theme_dark_onPrimaryContainer">#FFFFFF</color>
+    <color name="md_theme_dark_secondary">#888888</color>
+    <color name="md_theme_dark_onSecondary">#000000</color>
+    <color name="md_theme_dark_secondaryContainer">#141414</color>
+    <color name="md_theme_dark_onSecondaryContainer">#CCCCCC</color>
+    <color name="md_theme_dark_tertiary">#888888</color>
+    <color name="md_theme_dark_onTertiary">#000000</color>
+    <color name="md_theme_dark_tertiaryContainer">#1A1A1A</color>
+    <color name="md_theme_dark_onTertiaryContainer">#CCCCCC</color>
+    <color name="md_theme_dark_error">#FF0000</color>
+    <color name="md_theme_dark_errorContainer">#330000</color>
+    <color name="md_theme_dark_onError">#FFFFFF</color>
+    <color name="md_theme_dark_onErrorContainer">#FFAAAA</color>
+    <color name="md_theme_dark_background">#000000</color>
+    <color name="md_theme_dark_onBackground">#FFFFFF</color>
+    <color name="md_theme_dark_surface">#0A0A0A</color>
+    <color name="md_theme_dark_onSurface">#FFFFFF</color>
+    <color name="md_theme_dark_surfaceVariant">#1A1A1A</color>
+    <color name="md_theme_dark_onSurfaceVariant">#FFFFFF</color>
+    <color name="md_theme_dark_outline">#444444</color>
+    <color name="md_theme_dark_inverseOnSurface">#000000</color>
+    <color name="md_theme_dark_inverseSurface">#CCCCCC</color>
+    <color name="md_theme_dark_inversePrimary">#888888</color>
+    <color name="md_theme_dark_shadow">#000000</color>
+    <color name="md_theme_dark_surfaceTint">#FFFFFF</color>
+    <color name="md_theme_dark_outlineVariant">#333333</color>
+    <color name="md_theme_dark_scrim">#000000</color>
+</resources>

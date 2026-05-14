@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="@string/pref_category_voice_changer">
+        <ListPreference
+            android:icon="@drawable/ic_mic_24dp"
+            android:key="voice_changer_mode"
+            android:title="@string/pref_voice_changer_mode_title"
+            android:summary="@string/pref_voice_changer_mode_summary"
+            android:entries="@array/voice_changer_mode_entries"
+            android:entryValues="@array/voice_changer_mode_values"
+            android:defaultValue="OFF" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="@string/pref_category_voice_changer_info">
+        <Preference
+            android:icon="@drawable/ic_privacy_tip_24dp"
+            android:title="@string/pref_voice_changer_info_title"
+            android:summary="@string/pref_voice_changer_info_summary"
+            android:selectable="false" />
+        <Preference
+            android:icon="@drawable/ic_warning_24dp"
+            android:key="voice_changer_reset_warning"
+            android:title="@string/pref_voice_changer_reset_warning_title"
+            android:summary="@string/pref_voice_changer_reset_warning_summary" />
+    </PreferenceCategory>
+
+</PreferenceScreen>
